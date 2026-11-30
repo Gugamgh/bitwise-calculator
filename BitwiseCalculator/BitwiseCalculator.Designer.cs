@@ -1,6 +1,6 @@
 ﻿namespace BitwiseCalculator
 {
-    partial class Form1
+    partial class BitwiseCalculator
     {
         /// <summary>
         ///  Required designer variable.
