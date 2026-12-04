@@ -114,6 +114,7 @@ public static class BitwiseDouble
      */
     public static double Divide(double a, double b)
     {
+        if (b == 0) throw new DivideByZeroException();
         long ea, eb;
         ulong sa, sb, ma, mb;
         Unpack(a, out sa, out ea, out ma);
