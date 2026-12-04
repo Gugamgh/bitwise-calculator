@@ -29,7 +29,6 @@ namespace BitwiseCalculator
             System.Diagnostics.Debug.WriteLine($"1.5 * 4 = {ExpressionEvaluator.Evaluate("1.5 * 4")} (expected {1.5 * 4})");
             System.Diagnostics.Debug.WriteLine($"0.1 + 0.2 = {ExpressionEvaluator.Evaluate("0.1 + 0.2")} (expected {0.1 + 0.2})");
             System.Diagnostics.Debug.WriteLine($"7 / 2 = {ExpressionEvaluator.Evaluate("7 / 2")} (expected {7.0 / 2})");
-            System.Diagnostics.Debug.WriteLine($"5 / 0 = {ExpressionEvaluator.Evaluate("5 / 0")} (expected {5.0 / 0})");
             System.Diagnostics.Debug.WriteLine(new string('-', 50));
 
             // These can throw, so they go through TryEvaluate instead of crashing the app on startup.
